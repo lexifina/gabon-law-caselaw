@@ -1,0 +1,1897 @@
+# Préambule et visas
+
+Au nom du Peuple gabonais ;
+
+La Cour constitutionnelle ;
+
+Vu la lettre n°000134/MPPD/SG/DGFEE/BCR du 21 mai 2004, enregistrée au Greffe de la Cour le 27 mai 2004 sous le n°009 bis/GCC, par laquelle le Ministre d’Etat chargé de la Planification et de la Programmation du Développement a déféré à la Cour constitutionnelle les résultats provisoires du recensement général de la population et de l’habitat, organisé en 2003, aux fins de contrôle de la fiabilité desdits résultats en vue de leur homologation;
+
+Vu la Constitution;
+
+Vu la loi organique n° 9/91 du 26 septembre 1991 sur la Cour constitutionnelle, modifiée par la loi organique n°3/2003 du 2 juin 2003;
+
+Vu l’ordonnance n° 1/92/PR du 14 février 1992 portant organisation d’un recensement général de la population et de l’habitat en République gabonaise;
+
+Le Rapporteur ayant été entendu;
+
+1.- Considérant que par lettre susvisée, le Ministre d’Etat chargé de la Planification et de la Programmation du Développement a soumis à la Cour constitutionnelle les résultats provisoires du recensement général de la population et de l’habitat organisé en 2003, aux fins de contrôle de la fiabilité desdits résultats en vue de leur homologation, conformément aux dispositions de l’article 2 de la loi organique sur la Cour constitutionnelle, aux termes desquelles celle-ci assure directement la surveillance des opérations de recensement général de la population;
+
+2.- Considérant que l’instruction à laquelle est assujettie toute requête ou demande présentée à la Haute juridiction a permis à celle-ci de contrôler sur toute l’étendue
+
+du territoire national, trois mois durant, la manière dont lesdites opérations ont été effectuées; que pour ce faire, elle a procédé à l’audition de toutes les autorités administratives locales, depuis les Gouverneurs de province jusqu’aux Chefs des différents villages y compris les Maires des Communes et d’Arrondissements avec les Chefs de quartiers; que par ailleurs, tout document pouvant éclairer la religion de la Cour a été collecté, notamment, les résultats des recensements administratifs effectués par les autorités administratives locales;
+
+3.- Considérant qu’il ressort de l’instruction ainsi menée, s’agissant de l’habitat, que le rapport du Ministère de la Planification et de la Programmation du Développement portant liste des localités recensées intègre, au nombre des divisions administratives reconnues par l’Etat, de simples points de repère servant à faciliter le travail des agents recenseurs, en violation des dispositions de l’article 2 de l’ordonnance n°1/92/PR du 14 février 1992 susvisée; que selon les prescriptions dont s’agit, la population doit être dénombrée et répartie avec le maximum d’exactitude par divisions administratives; qu’il échet donc de corriger la liste incriminée en se conformant au découpage administratif en vigueur;
+
+4.- Considérant, s’agissant du décompte de la population, qu’il est apparu au cours de l’instruction que les opérations de dénombrement de la population ont été émaillées de nombreux manquements, insuffisances et autres lacunes; qu’il en est ainsi du cas général, dans toutes les localités, des étrangers en situation irrégulière qui se sont soustraits au recensement général de la population pour l’avoir confondu avec les opérations de contrôle de la régularité de leur séjour ; que tels sont également les cas de nombre de localités qui n’ont pas été recensées pour cause d’inaccessibilité ou d’insuffisance de moyens logistiques, des populations de plusieurs autres localités qui ont tout simplement refusé de se faire recenser, d’un grand nombre encore de localités qui n’ont pas été recensées parce qu’inconnues par les agents recenseurs, et, enfin, des localités simplement omises;
+
+5.- Considérant qu’il est indéniable, au regard des constats qui précèdent, que la gravité et le trop grand nombre des manquements, insuffisances et lacunes ci-dessus décrits ont affecté de manière déterminante les résultats provisoires auxquels les agents recenseurs sont parvenus; qu’à preuve, les résultats des recensements administratifs collectés dans chacune des localités qui constituent le territoire national sont supérieurs à ceux soumis au contrôle de la Cour, alors même que dans la plupart des cas, lesdits recensements administratifs remontent à 1995, pour les plus anciens;
+
+6.- Considérant, en conséquence, qu’après l’examen des résultats préliminaires du Bureau central du recensement général de la population et de l’habitat, l’examen des résultats des différents recensements administratifs, l’audition des diverses autorités administratives locales et leurs auxiliaires, notamment, les Chefs de cantons, de regroupements, de villages et de quartiers ainsi que l’examen des conclusions des experts, la Cour a procédé à des corrections et des redressements qu’elle a jugés nécessaires; qu’à la suite de toutes ces opérations, la population gabonaise est évaluée en 2003 à 1.517.685 habitants, répartie dans les divisions administratives selon le tableau ci-après:
+
+RECENSEMENT DE LA POPULATION GABONAISE
+
+LIEU DE RESIDENCE
+
+BUREAU
+
+CENTRAL
+
+RGPH 2003
+
+DONNEES INSTRUCTIONS COUR CONST. ACTUALISEES
+
+PROVINCE DE L’ESTUAIRE
+
+645964
+
+662028
+
+COMMUNE DE LIBREVILLE
+
+525064
+
+538195
+
+1ER ARRONDISSEMENT
+
+90682
+
+92950
+
+2ème ARRONDISSEMENT
+
+95623
+
+98014
+
+3ème ARRONDISSEMENT
+
+107851
+
+110548
+
+4ème ARRONDISSEMENT
+
+34860
+
+35732
+
+5ème ARRONDISSEMENT
+
+109562
+
+112302
+
+6ème ARRONDISSEMENT
+
+86486
+
+88649
+
+DEPARTEMENT DU
+
+KOMO – MONDAH
+
+100314
+
+104875
+
+CANTON KOMO- NTOUM
+
+3894
+
+3992
+
+CANTON IKOY-TSINI
+
+33432
+
+34268
+
+CANTON OCEAN GONGOUE
+
+559
+
+573
+
+CANTON MBEI
+
+1629
+
+1670
+
+COMMUNE DE NTOUM
+
+12400
+
+12711
+
+COMMUNE D’OWENDO
+
+50400
+
+51661
+
+DEPARTEMENT DU KOMO
+
+12472
+
+12690
+
+CANTON KOMO
+
+3730
+
+3824
+
+CANTON BOKOUE
+
+4575
+
+4576
+
+CANTON ENGONG
+
+1560
+
+1600
+
+COMMUNE DE KANGO
+
+2624
+
+2690
+
+DEPARTEMENT DE LA NOYA
+
+6114
+
+6268
+
+CANTON MOUNI-NOYA
+
+3072576
+
+315
+
+CANTON OCEAN-MONDAH
+
+3231
+
+2641
+
+COMMUNE DE COCOBEACH
+
+3312
+
+LIEU DE RESIDENCE
+
+BUREAU
+
+CENTRAL
+
+RGPH 2003
+
+DONNEES INSTRUCTIONS COUR CONST. ACTUALISEES
+
+PROVINCE DU
+
+HAUT-OGOOUE
+
+122253
+
+228471
+
+DEPARTEMENT DE LA MPASSA
+
+50244
+
+117768
+
+CANTON LEKABI
+
+1224
+
+4932
+
+CANTON KASSA
+
+6409
+
+6849
+
+CANTON DJOUMOU
+
+1129
+
+2147
+
+COMMUNE DE FRANCEVILLE
+
+41042
+
+103840
+
+1ER ARRONDISSEMENT
+
+10494
+
+20442
+
+2ème ARRONDISSEMENT
+
+13857
+
+38614
+
+3ème ARRONDISSEMENT
+
+8197
+
+26324
+
+4ème ARRONDISSEMENT
+
+8494
+
+18460
+
+DEPARTEMENT DE LA LEBOMBI-LEYOU
+
+38159
+
+53921
+
+CANTON DE LEBOMBI-LEKIDI
+
+1500
+
+3104
+
+CANTON DE LEKIDI-LEYOU
+
+376
+
+2389
+
+COMMUNE DE MOUNANA
+
+5725
+
+5725
+
+COMMUNE DE MOANDA
+
+30558
+
+427703
+
+1ER ARRONDISSEMENT
+
+20593
+
+29455
+
+2ème ARRONDISSEMENT
+
+9965
+
+13248
+
+DEPARTEMENT DE LEKOKO
+
+2889
+
+3412
+
+CANTON LEBOMBI
+
+464
+
+752
+
+CANTON MIAGASSA
+
+228
+
+463
+
+COMMUNE DE BAKOUMBA
+
+2197
+
+2197
+
+DEPARTEMENT DE
+
+L’OGOOUE LETILI
+
+2120
+
+4043
+
+CANTON DE MALOUNDOU
+
+659
+
+1426
+
+CANTON LOULA
+
+633
+
+1766
+
+COMMUNE DE BOUMANGO
+
+828
+
+851
+
+DEPARTEMENT DE
+
+DJOUORI-AGNILI
+
+2512
+
+4301
+
+CANTON LEKEYE
+
+697
+
+1380
+
+CANTON KAYIE
+
+153
+
+1113
+
+COMMUNE DE BONGOVILLE
+
+1662
+
+1808
+
+DEPARTEMENT DES PLATEAUX
+
+5461
+
+9122
+
+CANTON LOURI
+
+560
+
+1404
+
+CANTON
+
+DJOUELE-LABOUMI
+
+255
+
+587
+
+CANTON DJOUYA
+
+540
+
+1288
+
+COMMUNE DE LEKONI
+
+4106
+
+5843
+
+DEPARTEMENT DE LA DJOUE
+
+1653
+
+3503
+
+CANTON GAYI
+
+603
+
+1335
+
+CANTON MPANI
+
+377
+
+1083
+
+COMMUNE D’ONGA
+
+673
+
+1085
+
+DEPARTEMENT DE
+
+LEKONI-LEKORI
+
+4482
+
+8978
+
+CANTON DE LEWOUMOU
+
+267
+
+932
+
+CANTON LESSIMI
+
+407
+
+873
+
+CANTON LIMI
+
+342
+
+968
+
+CANTON LEBEYI
+
+646
+
+1863
+
+COMMUNE D’AKIENI
+
+2820
+
+4342
+
+DEPARTEMENT DE LA
+
+SEBE-BROKOLO
+
+10777
+
+12228
+
+CANTON LEKORI
+
+668
+
+969
+
+CANTON MOUNIANDJI
+
+1370
+
+1837
+
+CANTON LEKALA
+
+721
+
+1443
+
+CANTON LOUAMI-LELAMA
+
+1273
+
+1115
+
+CANTON SEBE-LOURI
+
+488
+
+607
+
+COMMUNE D’OKONDJA
+
+6257
+
+6257
+
+DEPARTEMENT DE
+
+LEKABI-LEWOLO
+
+2460
+
+6417
+
+CANTON EKOULA
+
+475
+
+1287
+
+CANTON ENKORO (NGATARA)
+
+363
+
+1208
+
+CANTON NGOUA
+
+374
+
+1641
+
+COMMUNE DE NGOUONI
+
+1248
+
+2281
+
+DEPARTEMENT DE
+
+MBAYI-BRIKOLO
+
+1496
+
+4778
+
+CANTON BRIKOLO
+
+569
+
+3135
+
+COMMUNE D’ABOUMI
+
+927
+
+1643
+
+LIEU DE RESIDENCE
+
+BUREAU
+
+CENTRAL
+
+RGPH 2003
+
+DONNEES INSTRUCTIONS COUR CONST. ACTUALISEES
+
+PROVINCE DU
+
+MOYEN-OGOOUE
+
+51027
+
+60990
+
+DEPARTEMENT DE L’OGOOUE ET DES LACS
+
+40455
+
+47812
+
+CANTON LACS DU NORD
+
+476
+
+1289
+
+CANTON OGOOUE AVAL
+
+654
+
+1887
+
+CANTON OGGOUE AMONT
+
+5189
+
+5319
+
+CANTON LACS DU SUD
+
+1238
+
+3101
+
+CANTON OGOOUE-NGOUNIE
+
+716
+
+1249
+
+CANTON OGOOUE-MBINE
+
+4065
+
+5055
+
+CANTON ROUTE FOUGAMOU
+
+3842
+
+5029
+
+COMMUNE DE LAMBARENE
+
+24275
+
+24883
+
+1ER ARRONDISSEMENT
+
+12089
+
+12392
+
+2ème ARRONDISSEMENT
+
+12186
+
+12491
+
+DEPARTEMENT DE L’ABANGA-BIGNE
+
+10572
+
+13178
+
+CANTON BIFOUN-WELIGA
+
+1109
+
+1930
+
+CANTON EBEL-ABANGA
+
+1061
+
+1827
+
+CANTON SAMKITA
+
+3323
+
+3407
+
+CANTON EBEL-ALEMBE
+
+570
+
+996
+
+COMMUNE DE NDJOLE
+
+4509
+
+5018
+
+LIEU DE RESIDENCE
+
+BUREAU
+
+CENTRAL
+
+RGPH 2003
+
+DONNEES INSTRUCTIONS COUR CONST. ACTUALISEES
+
+PROVINCE DE LA NGOUNIE
+
+79689
+
+101415
+
+DEPARTEMENT DE LA DOUYA-ONOYE
+
+22437
+
+23144
+
+CANTON DIBADI
+
+381
+
+470
+
+CANTON DIKOKA
+
+880
+
+871
+
+CANTON NGOUNIE CENTRE
+
+617
+
+729
+
+COMMUNE DE MOUILA
+
+20559
+
+21074
+
+1ER ARRONDISSEMENT
+
+14368
+
+14728
+
+2ème ARRONDISSEMENT
+
+6191
+
+6346
+
+DEPARTEMENT DE
+
+TSAMBA-MAGOTSI
+
+12455
+
+12769
+
+CANTON BANDA
+
+3229
+
+3310
+
+CANTON SINDARA
+
+1381
+
+1416
+
+CANTON TANDOU
+
+1116
+
+1144
+
+CANTON DIBWA
+
+948
+
+972
+
+CANTON OUMBA
+
+1097
+
+1125
+
+COMMUNE DE FOUGAMOU
+
+4684
+
+4802
+
+DEPARTEMENT DE NDOLOU
+
+4811
+
+5619
+
+CANTON DOUBANGA
+
+345
+
+655
+
+CANTON DOUREMBOU
+
+603
+
+994
+
+CANTON KOUMOU
+
+858
+
+880
+
+CANTON PENI
+
+443
+
+455
+
+COMMUNE DE MANDJI
+
+2562
+
+2635
+
+DEPARTEMENT DE MOUGALABA
+
+2078
+
+2571
+
+CANTON BASSE MOUGALABA
+
+616
+
+887
+
+CANTON HAUTE MOUGALABA
+
+484
+
+681
+
+COMMUNE DE GUIETSOU
+
+978
+
+1003
+
+DEPARTEMENT DE LA DOLA
+
+6556
+
+7858
+
+CANTON DOLA NORD
+
+422
+
+632
+
+CANTON DOLA SUD
+
+1076
+
+1345
+
+COMMUNE DE NDENDE
+
+5058
+
+5881
+
+DEPARTEMENT DE
+
+LOUETSI BIBAKA
+
+3422
+
+3680
+
+CANTON HAUTE LOUETSI
+
+2296
+
+2296
+
+CANTON HAUTE BIBAKA
+
+125
+
+132
+
+COMMUNE DE MALINGA
+
+1001
+
+1252
+
+DEPARTEMENT DE
+
+LOUETSI-WANO
+
+9209
+
+12849
+
+CANTON SOUNGOU
+
+1221
+
+2575
+
+CANTON WANO-BIRUMBOU
+
+1681
+
+3809
+
+COMMUNE DE LEBAMBA
+
+6307
+
+6465
+
+DEPARTEMENT DE
+
+BOUMI- LOUETSI
+
+10228
+
+22854
+
+CANTON
+
+BAGANDOU-NGOUNIE
+
+596
+
+1081
+
+CANTON BASSE LOUETSI
+
+1420
+
+5681
+
+CANTON DOUA
+
+2012
+
+3168
+
+CANTON LOUETSI-BOUMI
+
+1134
+
+4570
+
+CANTON NGOUNIE-LOUETSI
+
+771
+
+1010
+
+CANTON WANO-IVINDJI
+
+704
+
+3663
+
+COMMUNE DE MBIGOU
+
+3591
+
+3681
+
+DEPARTEMENT DE L’OGOULOU
+
+8493
+
+10071
+
+CANTON DIBWA
+
+843
+
+1491
+
+CANTON HAUTE DIKOBI
+
+565
+
+619
+
+CANTON HAUTE OGOULOU
+
+1821
+
+1836
+
+CANTON OGOULOU-ONOYE
+
+1652
+
+1868
+
+CANTON VIEUX MIMONGO
+
+315
+
+650
+
+CANTON OMBA
+
+963
+
+1100
+
+COMMUNE DE MIMONGO
+
+2334
+
+2507
+
+LIEU DE RESIDENCE
+
+BUREAU
+
+CENTRAL
+
+RGPH 2003
+
+DONNEES INSTRUCTIONS COUR CONST. ACTUALISEES
+
+PROVINCE DE LA NYANGA
+
+42260
+
+50297
+
+DEPARTEMENT DE MOUGOUTSI
+
+22354
+
+26137
+
+CANTON DOUSSEGOUSSOU
+
+1409
+
+2285
+
+CANTON DOUGHEGNY
+
+945
+
+2961
+
+CANTON MOUGALA-DIVOUNGOU
+
+1225
+
+1687
+
+COMMUNE DE TCHIBANGA
+
+18735
+
+19204
+
+1ER ARRONDISSEMENT
+
+10793
+
+11063
+
+2ème ARRONDISSEMENT
+
+7942
+
+8141
+
+DEPARTEMENT DE LA BASSE-BANIO
+
+7038
+
+7186
+
+CANTON LOUBETSI-DIVOUNGOU
+
+476
+
+487
+
+CANTON MAYOMBE
+
+2640
+
+2707
+
+CANTON MOUWAMBI
+
+187
+
+192
+
+COMMUNE DE MAYUMBA
+
+3735
+
+3800
+
+DEPARTEMENT DE LA HAUTE-BANIO
+
+1049
+
+1888
+
+CANTON LOUZIBI
+
+242
+
+450
+
+CANTON LAGUNE
+
+199
+
+199
+
+COMMUNE DE NDINDI
+
+608
+
+1239
+
+DEPARTEMENT DE LA DOUIGNY
+
+5757
+
+7374
+
+CANTON DOUBANDJI
+
+618
+
+1262
+
+CANTON MIGAMBA-YARA
+
+1378
+
+2073
+
+CANTON DOUAMI-MOUEMBI
+
+529
+
+726
+
+COMMUNE DE MOABI
+
+3232
+
+3313
+
+DEPARTEMENT DE LA DOUTSILA
+
+3179
+
+3920
+
+CANTON HAUTE DOLA
+
+959
+
+1644
+
+CANTON HAUTE CONGO
+
+786
+
+806
+
+COMMUNE DE MABANDA
+
+1434
+
+1470
+
+DEPARTEMENT DE MONGO
+
+2883
+
+3792
+
+CANTON DOUKI
+
+874
+
+1249
+
+CANTON VOUNGOU
+
+1300
+
+1816
+
+COMMUNE DE MOULENGUI-BINDZA
+
+709
+
+727
+
+LIEU DE RESIDENCE
+
+BUREAU
+
+CENTRAL
+
+RGPH 2003
+
+DONNEES INSTRUCTIONS COUR CONST. ACTUALISEES
+
+PROVINCE DE
+
+L’OGOOUE-IVINDO
+
+53607
+
+64163
+
+DEPARTEMENT DE L’IVINDO
+
+25655
+
+27933
+
+CANTON NTANG-LOULI
+
+1260
+
+1320
+
+CANTON ABOYE
+
+2193
+
+2248
+
+CANTON MOUNIANDJI
+
+2816
+
+2887
+
+CANTON LIBOUMBA
+
+2214
+
+2270
+
+CANTON IVINDI
+
+2043
+
+3700
+
+COMMUNE DE MAKOKOU
+
+15129
+
+15508
+
+1ER ARRONDISSEMENT
+
+9389
+
+9624
+
+2ème ARRONDISSEMENT
+
+5740
+
+5884
+
+DEPARTEMENT DE LA ZADIE
+
+12480
+
+15204
+
+CANTON LOUE
+
+2987
+
+3769
+
+CANTON DJOUA
+
+2704
+
+3379
+
+CANTON MBENGOUE
+
+1009
+
+1050
+
+CANTON SASSAMONGO
+
+/
+
+2035
+
+COMMUNE DE MEKAMBO
+
+4677
+
+4971
+
+DEPARTEMENT DE LA MVOUNG
+
+3540
+
+5821
+
+CANTON DZOUE
+
+547
+
+1190
+
+CANTON BELEME
+
+1307
+
+1631
+
+COMMUNE D’OVAN
+
+1686
+
+3000
+
+DEPARTEMENT DE LA LOPE
+
+11932
+
+15205
+
+CANTON LEZINDA
+
+1356
+
+1563
+
+CANTON FIENG-OKANO
+
+1985
+
+2221
+
+CANTON NKE
+
+588
+
+595
+
+CANTON LELEDI
+
+1102
+
+3752
+
+CANTON OFFOUE-AVAL
+
+907
+
+930
+
+COMMUNE DE BOOUE
+
+5994
+
+6144
+
+LIEU DE RESIDENCE
+
+BUREAU
+
+CENTRAL
+
+RGPH 2003
+
+DONNEES INSTRUCTIONS COUR CONST. ACTUALISEES
+
+PROVINCE DE
+
+L’OGOOUE LOLO
+
+49969
+
+64534
+
+DEPARTEMENT DE LA LOLO-BOUENGUIDI
+
+21704
+
+26630
+
+CANTON BASSE-LOMBO
+
+905
+
+1633
+
+CANTON BOUENGUIDI-MOALO
+
+1971
+
+2116
+
+CANTON LOLO-WAGNA
+
+2956
+
+4727
+
+DISTRICT DE POPA
+
+/
+
+1884
+
+COMMUNE DE KOULAMOUTOU
+
+/
+
+16270
+
+1ER ARRONDISSEMENT
+
+/
+
+6075
+
+2ème ARRONDISSEMENT
+
+/
+
+10195
+
+DEPARTEMENT DE LA LOMBO BOUENGUIDI
+
+4294
+
+6197
+
+CANTON HAUTE-LOMBO
+
+1168
+
+2446
+
+CANTON HAUTE BOUENGUIDI
+
+1658
+
+2446
+
+COMMUNE DE PANA
+
+1468
+
+1505
+
+DEPARTEMENT DE
+
+OFFOUE-ONOYE
+
+4112
+
+5471
+
+CANTON OFFOUE
+
+1879
+
+2614
+
+CANTON ONOYE
+
+836
+
+1425
+
+COMMUNE D’IBOUNDJI
+
+1397
+
+1432
+
+DEPARTEMENT DE MULUNDU
+
+19859
+
+26036
+
+CANTON LEYOU
+
+2477
+
+5703
+
+CANTON LASSIO-SEBE
+
+6055
+
+5375
+
+CANTON OGOOUE-AVAL
+
+806
+
+1586
+
+CANTON OGOOUE-AMONT
+
+1859
+
+3013
+
+CANTON POUNGUI
+
+1297
+
+1909
+
+COMMUNE DE LASTOURVILLE
+
+7365
+
+8450
+
+LIEU DE RESIDENCE
+
+BUREAU
+
+CENTRAL
+
+RGPH 2003
+
+DONNEES INSTRUCTIONS COUR CONST. ACTUALISEES
+
+PROVINCE DE
+
+L’OGOOUE-MARITIME
+
+123112
+
+128774
+
+DEPARTEMENT DE BENDJE
+
+107449
+
+112424
+
+CANTON OCEAN
+
+1142
+
+1171
+
+CANTON OGOOUE
+
+2113
+
+3087
+
+CANTON LAC ANENGUE
+
+1062
+
+2454
+
+COMMUNE DE PORT-GENTIL
+
+103132
+
+105712
+
+1ER ARRONDISSEMENT
+
+16240
+
+16647
+
+2ème ARRONDISSEMENT
+
+39797
+
+40792
+
+3ème ARRONDISSEMENT
+
+20469
+
+20981
+
+4ème ARRONDISSEMENT
+
+26626
+
+27292
+
+DEPARTEMENT D’ETIMBOUE
+
+6649
+
+6818
+
+CANTON LAGUNE-NKOMI
+
+1885
+
+1933
+
+CANTONREMBO-NKOMI
+
+2734
+
+2803
+
+CANTON LAGUNE-NGOWE
+
+525
+
+539
+
+COMMUNE D’OMBOUE
+
+1505
+
+1543
+
+DEPARTEMENT DE NDOUGOU
+
+9014
+
+9532
+
+CANTON LAGUNE NDOUGOU
+
+290
+
+495
+
+CANTON BASSE-NYANGA
+
+302
+
+312
+
+CANTON REMBO-BONGO
+
+53
+
+146
+
+COMMUE DE GAMBA
+
+8369
+
+8579
+
+LIEU DE RESIDENCE
+
+BUREAU
+
+CENTRAL
+
+RGPH 2003
+
+DONNEES INSTRUCTIONS COUR CONST. ACTUALISEES
+
+PROVINCE DU WOLEU-NTEM
+
+101851
+
+157013
+
+DEPARTEMENT DU WOLEU
+
+49886
+
+73235
+
+CANTON KYE
+
+3132
+
+7933
+
+CANTON WOLEU
+
+3394
+
+8797
+
+CANTON BISSOK
+
+3303
+
+7512
+
+CANTON ELLELEM
+
+2273
+
+4442
+
+CANTON NYE
+
+3404
+
+9310
+
+COMMUNE D’OYEM
+
+34380
+
+35241
+
+1ER ARRONDISSEMENT
+
+19007
+
+19483
+
+2ème ARRONDISSEMENT
+
+15373
+
+15758
+
+DEPARTEMENT DU NTEM
+
+24273
+
+44222
+
+CANTON NTEM 1
+
+4887
+
+5010
+
+CANTON KESS
+
+/
+
+4641
+
+CANTON MBOA’A
+
+/
+
+3642
+
+CANTON KOUM
+
+/
+
+5885
+
+CANTON MVEZE
+
+2448
+
+6101
+
+CANTON NTEM 2
+
+5317
+
+3642
+
+CANTON EKORETE
+
+828
+
+2433
+
+COMMUNE DE BITAM
+
+10793
+
+12868
+
+DEPARTEMENT DU
+
+HAUT-NTEM
+
+10624
+
+16843
+
+CANTON NORD
+
+1260
+
+2174
+
+CANTON SUD
+
+2759
+
+6070
+
+CANTON SOSSOLO-NTEM
+
+2988
+
+4156
+
+COMMUNE DE MINVOUL
+
+3617
+
+4443
+
+DEPARTEMENT DE L’OKANO
+
+12702
+
+16447
+
+CANTON OKALA
+
+1873
+
+1920
+
+CANTON LA LARA
+
+1788
+
+1833
+
+CANTON DOUM
+
+1476
+
+1767
+
+CANTON DOUMANZOU
+
+2017
+
+5240
+
+COMMUNE DE MITZIC
+
+5548
+
+5687
+
+DEPARTEMENT DU
+
+HAUT-KOMO
+
+4366
+
+6266
+
+CANTON KOMO-ABANGA
+
+568
+
+1764
+
+CANTON MBEY
+
+1004
+
+1638
+
+COMMUNE DE MEDOUNEU
+
+2794
+
+2864
+
+D E C I D E :
