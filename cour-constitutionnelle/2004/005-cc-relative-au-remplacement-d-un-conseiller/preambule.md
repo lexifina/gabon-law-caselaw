@@ -1,0 +1,25 @@
+# Préambule et visas
+
+Au nom du Peuple gabonais ;
+
+La Cour constitutionnelle ;
+
+Vu la requête introduite par Monsieur Pierre Claver MAGANGA MOUSSAVOU, Président du Parti Social Démocrate (P.S.D), en date du 13 Avril 2004 présentant l'exclusion de Monsieur MOUANDZA Basile, élu Conseiller municipal dans le deuxième Arrondissement de la Commune de Mouila et sollicitant le remplacement de ce dernier par Monsieur OFFIGA Adrien, candidat venant en neuvième position sur la liste de candidatures ;
+
+Vu la Constitution ;
+
+Vu la loi organique N° 9/91 du 26 septembre 1991 sur la Cour constitutionnelle, modifiée par la loi organique N° 003/03 du 2 juin 2003 ;
+
+Vu la loi N° 7/96 du 12 Mars 1996 portant dispositions communes à toutes les élections politiques, modifiée par la loi N° 10/98 du 10 juillet 1998 et l'ordonnance N° 005/2002 du 14 août 2002 ;
+
+Vu la loi N° 19/96 du 15 avril 1996 relative à l'élection des membres des Conseils départementaux et des Conseils municipaux ;
+
+Vu les décisions de proclamation des 13 et 24 janvier 2003 rendues par la Cour constitutionnelle ;
+
+Le rapporteur ayant été entendu ;
+
+1. Considérant que par requête susvisée, le Parti Social Démocrate (P.S.D) a saisi la Cour constitutionnelle aux fins de remplacement de Monsieur MOUANDZA Basile proclamé élu Conseiller municipal par décision de la Cour constitutionnelle en date du 13 janvier 2003, par Monsieur OFFIGA Adrien, candidat venant en neuvième position sur la liste de candidatures présentée par ledit parti politique dans le deuxième Arrondissement de la Commune de Mouila ;
+
+2. Considérant qu'après examen des pièces ainsi produites, il y a lieu de constater l'exclusion de Monsieur MOUANDZA Basile et de proclamer élu Conseiller municipal Monsieur OFFIGA Adrien, en remplacement de Monsieur MOUANDZA Basile ;
+
+D E C I D E
