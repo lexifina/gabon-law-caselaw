@@ -1,0 +1,53 @@
+# Décision N° 31/CC du 07/10/2010 relative au contrôle de constitutionnalité de la loi organique n°31/2010 relative aux lois de finances et à l’exécution du budget
+
+- Nature: Décision
+- Numéro: 31/CC
+- Date du texte: 2010-10-07
+- Autorité: COUR CONSTITUTIONNELLE
+- Publication: Journal officiel n°24 du 2010-11-24
+- Source: https://www.journal-officiel.ga/3762-31-cc-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 3 nouveau](art-003.md)
+  - [Article 4 nouveau](art-004.md)
+  - [Article 6 nouveau](art-006.md)
+  - [Article 8 nouveau](art-008.md)
+  - [Article 9 nouveau](art-009.md)
+  - [Article 10 nouveau](art-010.md)
+  - [Article 14 nouveau](art-014.md)
+  - [Article 26 nouveau](art-026.md)
+  - [Article 33 nouveau](art-033.md)
+  - [Article 35 nouveau](art-035.md)
+  - [Article 38 nouveau](art-038.md)
+  - [Article 39 nouveau](art-039.md)
+  - [Article 45 nouveau](art-045.md)
+  - [Article 47 nouveau](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49 nouveau](art-049.md)
+  - [Article 50 nouveau](art-050.md)
+  - [Article 51 nouveau](art-051.md)
+  - [Article 52 nouveau](art-052.md)
+  - [Article 62 nouveau](art-062.md)
+  - [Article 65 nouveau](art-065.md)
+  - [Article 74 nouveau](art-074.md)
+  - [Article 84 nouveau](art-084.md)
+  - [Article 1er](art-001.md)
+  - [Article 19 nouveau](art-019.md)
+  - [Article 23 nouveau](art-023.md)
+  - [Article 25 nouveau](art-025.md)
+  - [Article 26 nouveau](art-026-2.md)
+  - [Article 27 nouveau](art-027.md)
+  - [Article 24 nouveau](art-024.md)
+  - [Article 41 nouveau](art-041.md)
+  - [Article 62 nouveau](art-062-2.md)
+  - [Article 87 nouveau](art-087.md)
+  - [Article 91 nouveau](art-091.md)
+  - [Article 1er](art-001-2.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003-2.md)
+  - [Article 4](art-004-2.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006-2.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008-2.md)
