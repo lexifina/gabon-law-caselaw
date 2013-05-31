@@ -1,0 +1,59 @@
+# Préambule et visas
+
+AU NOM DU PEUPLE GABONAIS ;
+
+LA COUR CONSTITUTIONNELLE ;
+
+Vu la requête enregistrée au Greffe de la Cour le 4 mars 2013 sous le n°010/GCC, par laquelle Madame Brigitte ANGUILE DIOP, Messieurs Fidèle ETCHENDA, Jean de Dieu NDONG OVONO, Faustin ONANGA, Gilles Térence NZOGHE, Madame Edwige Lydie IGNANGA, Messieurs Godel INANGA YENDIYIK'A et Toussaint OBAM NANG, membres du Conseil National de la Communication, ont saisi la Cour Constitutionnelle aux fins de voir celle-ci, d'une part, statuer sur la constitutionnalité du décret n°0326/PR du 27 août 2012 portant création et composition d'une Commission Nationale d'Etudes sur les Régimes Spéciaux des Retraites, et, d'autre part, trancher le conflit opposant ladite Commission au Conseil National de la Communication, en ce que la Commission concernée ne les a pas pris en compte au nombre des bénéficiaires des régimes spéciaux des retraites ;
+
+Vu la Constitution ;
+
+Vu la loi organique n°9/91 du 26 septembre 1991 sur la Cour Constitutionnelle, modifiée par la loi organique n°009/2011 du 25 septembre 2011 ;
+
+Vu la loi organique n°14/91 du 24 mars 1992 portant organisation et fonctionnement du Conseil National de la Communication, modifiée par la loi organique n°016/2003 du 13 octobre 2004 ;
+
+Le Rapporteur ayant été entendu ;
+
+1- Considérant que par requête susvisée, Madame Brigitte ANGUILE DIOP, Messieurs Fidèle ETCHENDA, Jean de Dieu NDONG OVONO, Faustin ONANGA, Gilles Térence NZOGHE, Madame Edwige Lydie IGNANGA, Messieurs Godel INANGA YENDIYIK'A et Toussaint OBAM NANG, membres du Conseil National de la Communication, ont saisi la Cour Constitutionnelle aux fins de voir celle-ci, d'une part, statuer sur la constitutionnalité du décret n°0326/PR du 27 août 2012 portant création et composition d'une Commission Nationale d'Etudes sur les Régimes Spéciaux des Retraites et, d'autre part, trancher le conflit opposant ladite Commission au Conseil National de la Communication, en ce qu'elle ne les a pas pris en compte au nombre des bénéficiaires des régimes spéciaux des retraites ;
+
+2- Considérant qu'au soutien de leur requête, les intéressés, se fondant sur les dispositions des articles 84 et 97 de la Constitution, exposent que depuis la mise en place du Conseil National de la Communication en 1992, tous les membres qui s'y sont succédés n'ont jamais bénéficié de leurs pensions de retraite, alors même qu'ils avaient cotisé à cet effet durant leurs différents mandats ; que certains sont déjà décédés et leurs familles respectives ne peuvent pas se prévaloir de ce droit, faute de texte ; qu'ils précisent que l'article 12 de la loi organique n°14/91 du 24 mars 1992 portant organisation et fonctionnement du Conseil National de la Communication modifiée, susvisée, prévoit que le régime des pensions de retraite du Président et des autres membres de l'Institution est fixé par une loi ; qu'ils ont été surpris de constater que la Commission Nationale d'Etudes sur les Régimes Spéciaux des Retraites les a définitivement exclus de la liste des bénéficiaires des régimes spéciaux des retraites, en ne prenant en compte que le seul Président de l'Institution qui, pourtant, est avant tout membre au même titre qu'eux et désigné dans les mêmes conditions que ses collègues ; que par conséquent, les futurs retraités qu'ils sont ne sauraient accepter ce traitement discriminatoire ;
+
+3- Considérant par ailleurs que les requérants relèvent que le décret créant la Commission Nationale d'Etudes sur les Régimes Spéciaux des Retraites ne comporte pas les visas des lois organiques sur la Cour Constitutionnelle et sur le Conseil National de la Communication ; qu'ils en sollicitent donc la censure ;
+
+4- Considérant qu'en réaction à cette requête, le Conseiller, Chef du département juridique de la Primature, représentant la Commission Nationale d'Etudes sur les Régimes Spéciaux des Retraites, a soutenu que la requête des membres du Conseil National de la Communication est sans objet, ce, pour trois raisons essentielles, à savoir, d'abord que cette Commission n'est qu'une instance consultative qui a été mise en place pour harmoniser et unifier les différents régimes des retraites des personnalités ayant exercé de hautes fonctions ; ensuite que la Commission considérée ne fait que des propositions aux pouvoirs publics ; enfin que depuis la fin de ses travaux, aucun texte législatif ou réglementaire n'a encore été pris pour traduire en normes les conclusions auxquelles elle est parvenue ; qu'il conclut donc que les affirmations des requérants sont erronées lorsqu'ils assurent avoir été exclus du bénéfice d'un régime spécial de retraite, réservé aux personnalités ayant exercé des fonctions supérieures de la Nation, alors même qu'aucun texte ne consacre formellement cette exclusion ;
+
+5- Considérant qu'il a terminé en relevant que les dispositions de l'article 12 de la loi organique n°14/91 du 24 mars 1992, modifiée, susvisée, n'ont pas été violées, aucune interdiction n'ayant été faite pour l'adoption d'une loi qui régirait le régime de retraite des anciens membres du Conseil National de la Communication ;
+
+6- Considérant qu'entendu également au cours de l'instruction, le Conseiller juridique du Conseil National de la Communication, en sa qualité de représentant de ladite Institution à la Commission Nationale d'Etudes sur les Régimes Spéciaux des Retraites, a corroboré les déclarations des requérants ; qu'il a expliqué qu'un comité technique dont il ne faisait pas partie, avait été créé au sein de la Commission ; que c'est ce comité qui, en faisant une lecture rigide du décret, n'avait pas cru devoir étendre le régime spécial des retraites aux autres membres du Conseil National de la Communication ;
+
+Sur le moyen tiré de l'inconstitutionnalité du décret n°0326/PR du 27 mars 2012
+
+7- Considérant que les requérants exposent que le texte susvisé est contraire à la loi, en ce qu'il ne comporte pas dans son préambule la mention des lois organiques sur la Cour Constitutionnelle et sur le Conseil National de la Communication ; qu'en d'autres termes, l'absence de ces visas implique que les institutions concernées n'ont pas été préalablement consultées sur le contenu dudit décret, en violation des dispositions de leurs lois organiques respectives ; qu'ils réclament donc sa censure ;
+
+8- Considérant qu'il résulte des dispositions de l'article 35, alinéa 3, de la loi organique sur la Cour Constitutionnelle, que celle-ci doit être saisie dans le mois de la publication de l'acte réglementaire dont elle contrôle la conformité à la Constitution ;
+
+9- Considérant qu'il faut rappeler à cet égard que l'exigence de la publication vise à s'assurer que l'acte a été porté à la connaissance du public et qu'il est ainsi devenu opposable à tous ; que cette formalité permet donc aux personnes qui se sentent lésées par un tel acte de le soumettre au contrôle de constitutionnalité dans le mois qui suit sa publication ;
+
+10- Considérant que même si en l'espèce la preuve de la publication du décret n°0326/PR du 27 mars 2012 n'a pas été rapportée au cours de l'instruction, il n'en demeure pas moins que ledit texte a reçu exécution à travers la mise en place de la Commission Nationale d'Etudes sur les Régimes Spéciaux des Retraites au sein de laquelle le Conseil National de la Communication avait un représentant ;
+
+11- Considérant qu'en prenant de la sorte part aux travaux de la Commission par le truchement de leur représentant, sans élever de contestation quant à la forme du décret ou à sa procédure d'adoption, les requérants ont acquiescé à l'application de celui-ci, couvrant ainsi l'irrégularité dont il est entaché ; qu'en conséquence, leur demande tendant au contrôle a priori de la constitutionnalité du décret attaqué doit être déclarée irrecevable ;
+
+Sur le moyen tiré de l'examen du conflit opposant la Commission Nationale d'Etudes sur les Régimes Spéciaux des Retraites au Conseil National de la Communication
+
+12- Considérant que les membres du Conseil National de la Communication font grief à la Commission Nationale d'Etudes sur les Régimes Spéciaux des Retraites de les avoir exclus du bénéfice d'un régime spécial de retraite, à l'exception du Président de l'Institution qui, pourtant, est avant tout un membre désigné dans les mêmes conditions qu'eux ; que selon les requérants, cette situation a généré un conflit entre ladite Commission et l'Institution à laquelle ils appartiennent ;
+
+13- Considérant qu'en réplique, le représentant de la Commission Nationale d'Etudes sur les Régimes Spéciaux des Retraites réfute cet argumentaire en alléguant que rien ne s'oppose à l'adoption d'une loi qui viendrait réglementer le régime de retraite des anciens membres du Conseil National de la Communication ;
+
+14- Considérant que l'article 97 de la Constitution stipule que : « Tout conflit opposant le Conseil National de la Communication à un autre organisme public sera tranché à la diligence de l'une des parties par la Cour Constitutionnelle » ;
+
+15- Considérant qu'un organisme public s'entend d'un ensemble de services administratifs regroupés dans une structure et remplissant une fonction déterminée ; qu'il suit de là que la Commission Nationale d'Etudes sur les Régimes Spéciaux des Retraites, du fait qu'elle est constituée de plusieurs représentants de services de l'Administration et qu'elle a pour mission spécifique la définition d'une nouvelle politique normative en matière de régimes spéciaux de retraite, rentre bien dans la catégorie d'organismes publics visés par l'article 97 de la Constitution ci-dessus énoncé ;
+
+16- Considérant qu'il ressort des articles 3, 4, 5 et 6 de loi organique portant organisation et fonctionnement du Conseil National de la Communication que les Membres dudit Conseil sont nommés dans les mêmes formes et conditions ; que la durée de leur mandat est la même ; qu'ils portent tous le titre de Conseiller au moment de leur nomination ; qu'après leur désignation, un décret porte nomination des membres du Conseil National de la Communication ; que c'est seulement par la suite que l'un d'entre eux est désigné aux fonctions de Président de l'Institution ; que du reste, le décret qui porte nomination du Président vise, parmi les textes de base, celui nommant tous les membres ; que dans le même ordre d'idées, l'article 12 de la loi organique susvisée précise que le Président et les autres membres bénéficient du même traitement de base ; qu'ils peuvent faire valoir leurs droits à la retraite à la fin de leur mandat ; que leurs régimes de pension de retraite sont fixés par la loi ;
+
+17- Considérant qu'il importe d'ajouter que les articles 8 et 9 de la même loi organique assujettissent tous les membres du Conseil National de la Communication aux mêmes incompatibilités ;
+
+18- Considérant qu'il est acquis qu'en dépit des interventions du représentant du Conseil National de la Communication tendant au respect des dispositions légales ci-dessus rappelées, la Commission Nationale d'Etudes sur les Régimes Spéciaux des Retraites a refusé d'étendre le bénéfice du régime spécial de retraite aux autres membres du Conseil National de la Communication, sous prétexte que l'article 1er, alinéa 2, du décret n°0326/PR du 27 août 2012 critiqué ne les y a pas inclus ;
+
+19- Considérant qu'en décidant de ne retenir que le seul Président du Conseil National de la Communication comme bénéficiaire du régime spécial de retraite, la Commission Nationale d'Etudes sur les Régimes Spéciaux des Retraites crée de la sorte un traitement discriminatoire entre les membres d'une même Institution qu'il convient de réparer en prenant en compte les autres membres du Conseil National de la Communication auxquels l'article 12, alinéa 3, de la loi organique n°14/91 du 24 mars 1992, modifiée, susvisée, accorde le bénéfice d'un régime de retraite spécial ;
+
+D E C I D E :
