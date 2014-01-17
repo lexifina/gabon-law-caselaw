@@ -1,0 +1,12 @@
+# N° 126/CC du 30/10/2013 relative à la requête de Madame Juliette FEGUEMANE NZOGHE, tendant à la validation de sa candidature sur la liste présentée par le Parti Gabonais du Centre Indépendant à l'élection des membres des conseils départementaux et des conseils municipaux de décembre 2013, dans le département de l'Okano, province du Woleu-Ntem
+
+- Numéro: 126/CC
+- Date du texte: 2013-10-30
+- Autorité: COUR CONSTITUTIONNELLE
+- Publication: Journal officiel n°190 BIS du 2014-01-17
+- Source: https://www.journal-officiel.ga/2136-126-cc/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article premier](art-001.md)
+  - [Article 2](art-002.md)
