@@ -1,0 +1,45 @@
+# Préambule et visas
+
+AU NOM DU PEUPLE GABONAIS ;
+
+LA COUR CONSTITUTIONNELLE ;
+
+Vu la Constitution ;
+
+Vu la loi organique n°9/91 du 26 septembre 1991 sur la Cour Constitutionnelle, modifiée par la loi organique n°009/2011 du 25 septembre 2011 ;
+
+Vu le règlement de procédure de la Cour Constitutionnelle n°035/CC/06 du 10 novembre 2006 ;
+
+Vu la loi n°7/96 du 12 mars 1996 portant dispositions communes à toutes les élections politiques, modifiée par la loi n°007/2013 du 22 juillet 2013 ;
+
+Vu la loi n°19/96 du 15 avril 1996 relative à l'élection des membres des Conseils départementaux et des Conseils municipaux ;
+
+Le Rapporteur ayant été entendu ;
+
+1- Considérant que la requête de Madame Chantal MYBOTO, épouse GONDJOUT, tout comme celle de Monsieur Henri SENE INGUEZA, visent le même objet, à savoir l'annulation des résultats de l'élection des membres des conseils départementaux et des conseils municipaux du 14 décembre 2013 et concernent la même circonscription électorale, le 1er arrondissement de la commune de Libreville, sur le fondement de moyens similaires; que pour une bonne administration de la justice, il convient de les joindre pour y être statué par une seule et même décision ;
+
+2- Considérant que par requêtes susvisées, Madame Chantal MYBOTO, épouse GONDJOUT, demeurant à Libreville, boîte postale 1905, candidate tête de liste indépendante, assistée de Maître Lubin NTOUTOUME, Avocat au Barreau du Gabon et Monsieur Henri SENE INGUEZA, demeurant à Libreville, boîte postale 6075, candidat tête de la liste de la coalition formée par UFA/CDJ-EPI-PSD, ont saisi la Cour Constitutionnelle aux fins d'annulation des résultats de l'élection des membres des conseils départementaux et des conseils municipaux du 14 décembre 2013 au 1er arrondissement de la commune de Libreville, province de l’Estuaire, élection à l'issue de laquelle Madame Annie Chrystel Eugénie LIMBOURG IWENGA, candidate tête de la liste du Parti Démocratique Gabonais, a été déclarée élue ;
+
+3- Considérant qu'au soutien de leurs requêtes} Madame Chantal MYBOTO, épouse GONDJOUT et Monsieur Henri SENE INGUEZA affirment que de nombreuses irrégularités ont émaillé le scrutin du 14 décembre 2013 au 1er arrondissement de la commune de Libreville ; qu'à cet effet, ils citent pêle-mêle l'inobservation des conditions et formalités prescrites par la loi, la manipulation de la liste des scrutateurs de l'opposition, la violation de l'article 76 de la loi n°7/96 du 12 mars 1996 portant dispositions communes à toutes les élections politiques, modifiée, susvisée, la suspension intempestive des opérations de vote, la délivrance des procès-verbaux mouillés et illisibles, les incohérences relevées dans certains procès-verbaux et la manipulation des chiffres, laquelle a conduit Madame Chantal MYBOTO, épouse GONDJOUT, à solliciter de la Cour Constitutionnelle le recomptage des voix obtenues dans certains bureaux de vote par chaque liste de candidatures en compétition et de procéder à tous les redressements consécutifs à ce recomptage, avant de proclamer élus tous les candidats de la liste qu'elle a conduite ;
+
+4- Considérant qu'en réaction à ces requêtes, Madame Annie Chrystel Eugénie LIMBOURG IWENGA a, par la plume de ses Conseils, Maîtres Francis NKÉA NDZIGUE et Haymard Mayinou MOUTSINGA, tous deux Avocats au Barreau Gabon, soulevé, in limine litis, l'irrecevabilité de celles-ci aux motifs, d'une part, s'agissant de la requête de Madame Chantal MYBOTO, épouse GONDJOUT, que celle-ci a été rédigée sur le papier en-tête du cabinet d'Avocats qui la représente si bien que ladite requête est, en réalité, un acte de postulation dudit cabinet et non un acte émanant personnellement de l'intéressée, quand bien même elle en serait la signataire ; qu'elle fait observer à ce sujet que n'étant pas Avocat inscrit dans ce cabinet, Madame Chantal MYBOTO, épouse GONDJOUT, ne peut en signer l'acte de postulation ; qu'elle estime que l'auteur de cette requête semble être Maître Lubin NTOUTOUME et non la requérante elle-même ; qu'elle ajoute par ailleurs que la requête en question ne précise pas les noms des élus dont Madame Chantal MYBOTO, épouse GONDJOUT, conteste l'élection ;
+
+5- Considérant, d'autre part, relativement à la requête de Monsieur Henri SENE INGUEZA, que la défenderesse fait observer que ladite requête ne mentionne pas non plus les noms des élus dont il remet en cause l'élection; que toutes ces carences, qui violent les dispositions de l'article 72 de la loi organique sur la Cour Constitutionnelle, doivent être sanctionnées par l'irrecevabilité des requêtes dont s'agit ;
+
+6- Considérant, subsidiairement au fond, que Madame Annie Chrystel Eugénie LIMBOURG IWENGA relève, sur un plan tout à fait général, que les griefs invoqués dans les requêtes de ses contradicteurs concernent la mauvaise organisation des élections dont la liste de candidatures du Parti Démocratique Gabonais qu'elle conduisait a été victime au même titre que toutes les autres listes concurrentes ; que discutant les moyens en question les uns après les autres, elle a tiré la conclusion qu'aucun d'eux n'est établi ; qu'au demeurant, poursuit-elle, aucune mention dans ce sens n'a été portée dans les procès-verbaux des bureaux de vote critiqués ; qu'en conséquence, les requêtes de Madame Chantal MYBOTO, épouse GONDJOUT, et de Monsieur Henri SENE INGUEZA doivent être rejetées ;
+
+Sur le moyen tiré de l'irrecevabilité des requêtes en examen
+
+7- Considérant que Madame Annie Chrystel Eugénie LIMBOURG IWENGA a soulevé, in limine litis, l'irrecevabilité des requêtes introduites par Madame Chantal MYBOTO, épouse GONDJOUT, et Monsieur Henri SENE INGUEZA aux motifs, d'une part, que la requête de la première citée, en tant qu'elle a été rédigée sur papier en-tête du cabinet de l'Avocat qui la représente, doit être considérée comme émanant de ce dernier} même si la requérante en est la signataire ; qu'au demeurant, la loi organique sur la Cour Constitutionnelle ne prévoit pas la représentation des parties, mais plutôt leur assistance ; que, d'autre part, la requête de Monsieur Henri SENE INGUEZA n'indique nulle part les noms des élus dont l'élection est contestée, quand celle de Madame Chantal MYBOTO, épouse GONDJOUT, se limite à ne mentionner que le nom du candidat tête de la liste du Parti Démocratique Gabonais, le tout en violation des dispositions de l'article 72 de la loi organique sur la Cour Constitutionnelle ;
+
+8- Considérant que Madame Chantal MYBOTO, épouse GONDJOUT, rétorque que sa requête, non seulement fait clairement apparaître ses noms, prénoms et adresse ainsi que son seing au bas de celle-ci, malgré le papier en-tête de son Conseil, mais encore que ladite requête indique bien le nom de Madame Annie Chrystel Eugénie LIMBOURG IWENGA comme étant celui du candidat dont elle veut voir l'élection remise en cause ; que dès lors, elle estime que sa requête est conforme aux prescriptions de l'article 72 de la loi organique sur la Cour Constitutionnelle et doit, par conséquent, être déclarée recevable en la forme ;
+
+9- Considérant que l'article 72 de la loi organique sur la Cour Constitutionnelle dispose que : « à peine d'irrecevabilité, la requête doit contenir, les noms, prénoms, adresses et qualités du ou des requérants, le nom du ou des élus dont l'élection est contestée, ainsi que l'exposé des faits et des moyens invoqués. Elle doit être signée de son auteur. Les pièces utiles au soutien des moyens doivent être annexées à la requête » ;
+
+10- Considérant que le législateur en parlant du ou des élus dont l'élection est contestée a entendu faire une distinction entre les élections uninominales et celles plurinominales dans lesquelles la liste des candidats constitue la candidature ; qu'en d'autres termes, le système de scrutin de liste bloquée en vigueur induit qu'on ne puisse dissocier un candidat de ses colistiers ; qu'ainsi, lorsqu'un recours en annulation est dirigé contre une liste de candidatures, ce sont les noms de tous les élus de cette liste qui doivent être cités pour que la requête soit conforme aux exigences des dispositions précitées de l'article 72 et non celui du seul candidat, fut-il tête de la liste de candidatures, comme c'est le cas en l'espèce ;
+
+11- Considérant, par ailleurs, qu'il est sans conteste que la requête de Monsieur Henri SENE INGUEZA ne comporte aucun nom des élus de la circonscription électorale du 1er arrondissement de la commune de Libreville; que dans tous les cas, il a soutenu, aussi bien à l'instruction qu'au cours de l'audience publique du 22 janvier 2014, que son recours ne vise pas à remettre en cause l'élection de qui que ce soit, mais tend plutôt à dénoncer les manquements relevés dans l'organisation desdites élections ; qu'il n'en demeure pas moins qu'en agissant ainsi, le requérant a violé les dispositions de l'article 72 de la loi organique sur la Cour Constitutionnelle ;
+
+12- Considérant qu'il suit de l'analyse qui précède, que les requêtes de Madame Chantal MYBOTO, épouse GONDJOUT et de Monsieur Henri SENE INGUEZA doivent être déclarées irrecevables ;
+
+D E C I D E :
