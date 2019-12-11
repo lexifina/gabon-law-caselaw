@@ -1,0 +1,87 @@
+# Décision N° 350/CC du 29/10/2019 Relative au contrôle de constitutionnalité du Règlement Intérieur du Centre Gabonais des Elections
+
+- Nature: Décision
+- Numéro: 350/CC
+- Date du texte: 2019-10-29
+- Autorité: COUR CONSTITUTIONNELLE
+- Publication: Journal officiel n°46 BIS du 2019-12-11
+- Source: https://www.journal-officiel.ga/5262-350-cc-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- TITRE PREMIER ancien : DE L'ORGANISATION ET DES MISSIONS DU CENTRE GABONAIS DES ELECTIONS
+- Chapitre 1er ancien : Dénomination des membres du Bureau et durée du mandat
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+- Chapitre 2 ancien : Des missions du Centre Gabonais des Elections
+  - [Article 6](art-006.md)
+- TITRE PREMIER nouveau : DE LA DENOMINATION DES MEMBRES DU BUREAU, DE LA DUREE DU MANDAT ET DES MISSIONS DU CENTRE GABONAIS DES ELECTIONS
+- Chapitre 1er nouveau : DE LA DENOMINATION DES MEMBRES DU BUREAU ET DE LA DUREE DU MANDAT
+  - [Article 4 nouveau](art-004-2.md)
+  - [Article 5 nouveau](art-005-2.md)
+  - [Article 6 nouveau](art-006-2.md)
+- Chapitre 2 nouveau : DES MISSIONS DU CENTRE GABONAIS DES ELECTIONS
+  - [Article 7 nouveau](art-007.md)
+- Section 1 ancien : Le Bureau
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+  - [Article 12](art-012-2.md)
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 24](art-024-2.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 26](art-026-2.md)
+  - [Article 27](art-027.md)
+- Section 2 ancien : Le Secrétariat Général
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+  - [Article 37](art-037.md)
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+- Section 1 ancien : L'Assemblée Plénière
+  - [Article 41](art-041.md)
+  - [Article 41](art-041-2.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+- Section 2 ancien : Commissions Electorales locales
+  - [Article 49](art-049.md)
+  - [Article 49](art-049-2.md)
+- Section III ancien : Commissions ad hoc de travail
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+  - [Article 55](art-055.md)
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+  - [Article 64](art-064-2.md)
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+  - [Article 68](art-068.md)
+  - [Article 40](art-040.md)
+  - [Article 1er](art-001-2.md)
+  - [Article 2](art-002-2.md)
+  - [Article 3](art-003-2.md)
+  - [Article 4](art-004-3.md)
