@@ -1,0 +1,43 @@
+# Préambule et visas
+
+AU NOM DU PEUPLE GABONAIS ;
+
+LA COUR CONSTITUTIONNELLE ;
+
+Vu la requête enregistrée au Greffe de la Cour le 02 décembre 2022, sous le n°078/GCC, par laquelle le parti politique dénommé Parti pour le Développement et la Solidarité Sociale, représenté par son Président, Monsieur Séraphin NDAOT-REMBOGO, a saisi la Cour Constitutionnelle aux fins, d'une part, de faire constater la vacance d'un siège d'élu au conseil municipal de la commune d'Omboué, province de l'Ogooué-Maritime, suite au décès de Martin MAKAYA LOUEMBET et, d'autre part, de voir procéder à son remplacement par Madame Maryse NKERO FATOU, candidate qui suit immédiatement le dernier candidat proclamé élu sur la liste de candidatures présentée par ce parti politique ;
+
+Vu la Constitution ;
+
+Vu la loi organique n°9/91 du 26 septembre 1991 sur la Cour Constitutionnelle, modifiée par la loi organique n°027/2021 du 31 janvier 2022 ;
+
+Vu le règlement de procédure de la Cour Constitutionnelle n°035/CC/2006 du 10 novembre 2006, modifié par le règlement de procédure de la Cour Constitutionnelle n°047/CC/2018 du 20 juillet 2018 ;
+
+Vu la loi n°07/96 du 12 mars 1996 portant dispositions communes à toutes les élections politiques, modifiée par la loi n°013/2018 du 04 septembre 2018 ;
+
+Vu la loi n°19/96 du 15 avril 1996 relative à l'élection des membres des conseils départementaux et des conseils municipaux ;
+
+Vu la décision du Conseil d'Etat n°01/CE du 10 janvier 2019 portant proclamation des résultats de l'élection des membres des conseils départementaux et des conseils municipaux du 06 octobre 2018 ;
+
+Vu la décision du Conseil d'Etat n°02/CE du 04 mars 2019 portant proclamation des résultats de l'élection des membres des bureaux des conseils départementaux et des conseils municipaux des 3, 4 et 10 février 2019 ;
+
+Vu les décisions de la Cour Constitutionnelle n°321/CC du 17/06/2019, n°064/CC du 12/11/2020 et n°065/CC du 12/11/2020 relative au remplacement des conseillers au conseil municipal de la commune d'Omboué sur la liste de candidatures présentée par le parti politique dénommé Parti pour le Développement et la Solidarité Sociale ;
+
+Le Rapporteur ayant été entendu ;
+
+1-Considérant que par requête susvisée, le parti politique dénommé Parti pour le Développement et la Solidarité Sociale, représenté par son Président, Monsieur Séraphin NDAOT-REMBOGO, a saisi la Cour Constitutionnelle aux fins, d'une part, de faire constater la vacance d'un siège d'élu au conseil municipal de la commune d'Omboué, province de l'Ogooué-Maritime, suite au décès de Martin MAKAYA LOUEMBET et, d'autre part, de voir procéder à son remplacement par Madame Maryse NKERO FATOU, candidate qui suit immédiatement le dernier candidat proclamé élu sur la liste de candidatures présentée par ce parti politique ;
+
+2-Considérant qu'à l'appui de sa requête, le requérant a produit l'acte de décès de Martin MAKAYA LOUEMBET, la copie de la décision du Conseil d'Etat portant proclamation des résultats de l'élection des membres des conseils départementaux et des conseils municipaux et la copie de la liste de candidatures présentée par le parti politique dénommé Parti pour le Développement et la Solidarité Sociale à la commune d'Omboué, lors de l'élection des membres des conseils départementaux et des conseils municipaux du 06 octobre 2018 ;
+
+3-Considérant qu'aux termes des dispositions de l'article 15 de la loi n° 19/96 du 15 avril 1996, susvisée, en cas de décès d'un membre d'un conseil, il est pourvu à son remplacement par le candidat qui suit immédiatement le dernier candidat proclamé élu sur la liste de candidatures concernée ;
+
+4-Considérant qu'en l'espèce, il ressort de l'instruction que suite à l'exclusion de Madame Nicole OMANDA ABELOGO du parti politique dénommé Parti pour le Développement et la Solidarité Sociale, la Cour Constitutionnelle, par décision n°065/CC du 12 novembre 2020, a procédé à son remplacement par Madame Nancy Marlyne PIGA NKERO, laquelle avait remplacé Monsieur MOUGOUBI Jean Marie également démissionnaire ; que dès lors, Madame Alice PAKILA était devenue la candidate qui suivait le dernier candidat proclamé élu sur la liste de candidatures présentée par ce parti politique à l'élection des membres des conseils départementaux et des conseils municipaux du 06 octobre 2018 à la commune d'Omboué ; que cependant, l'intéressée faisant aussi partie, tout comme Madame Suzanne MOUNOGOU, d'une liste de militants ayant démissionné du parti politique dénommé Parti pour le Développement et la Solidarité Sociale le 28 janvier 2019, il en résulte que Madame Maryse NKERO FATOU devient désormais la candidate qui suit immédiatement le dernier candidat proclamé élu sur la liste de candidatures présentée par le parti politique dénommé Parti pour le Développement et la Solidarité Sociale ;
+
+5-Considérant qu'en conséquence de ce qui précède, il y a lieu, d'une part, de constater la vacance d'un siège d'élu au conseil municipal de la commune d'Omboué, province de l'Ogooué-Maritime, suite au décès de Martin MAKAYA LOUEMBET et, d'autre part, de proclamer élu Conseiller Municipal Madame Maryse NKERO FATOU, candidate qui suit immédiatement le dernier candidat proclamé élu sur la liste de candidatures présentée par le parti politique dénommé Parti pour le Développement et la solidarité Sociale, en remplacement de Martin MAKAYA LOUEMBET, décédé ;
+
+6-Considérant qu'il est établi que Martin MAKAYA LOUEMBET occupait les fonctions de deuxième Maire Adjoint au conseil municipal de la commune d'Omboué, province de l'Ogooué-Maritime ; que suite à ce décès son poste devient vacant ;
+
+7-Considérant que selon les dispositions de l'article 21 de la loi n°19/96 du 15 avril 1996, susvisée, les maires et leurs adjoints sont élus par les conseillers municipaux, à bulletin secret, à la majorité absolue au premier tour et à la majorité relative au deuxième tour ; que le conseil municipal est convoqué à cet effet par l'autorité de tutelle dans les huit jours qui suivent la notification de la décision de la Cour Constitutionnelle constatant la vacance ;
+
+8-Considérant que pour pourvoir le poste de deuxième Maire Adjoint de la commune d'Omboué, devenu vacant suite au décès de Martin MAKAYA LOUEMBET, il y a lieu de procéder à l'élection partielle du Bureau du conseil municipal de la commune d'Omboué dans les huit jours qui suivent la notification de la présente décision à l'autorité de tutelle.
+
+D E C I D E :
