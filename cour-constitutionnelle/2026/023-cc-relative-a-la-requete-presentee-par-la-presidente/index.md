@@ -1,0 +1,73 @@
+# Décision N° 023/CC du 04/06/2026 relative à la requête présentée par la Présidente du Sénat tendant au contrôle de conformité à la Constitution de la Résolution portant Règlement du Congrès du Parlement
+
+- Nature: Décision
+- Numéro: 023/CC
+- Date du texte: 2026-06-04
+- Autorité: COUR CONSTITUTIONNELLE
+- Publication: Journal officiel n°118 TER du 2026-06-12
+- Source: https://www.journal-officiel.ga/22531-023-cc-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+- CHAPITRE Ier : DES DISPOSITIONS GENERALES
+  - [Article 1er](art-001-2.md)
+  - [Article 2](art-002-2.md)
+  - [Article 3](art-003-2.md)
+- CHAPITRE II : DES ORGANES DU CONGRES
+  - [Article 4](art-004.md)
+- Section 1 : De l'Assemblée Plénière
+  - [Article 5](art-005.md)
+- Section 2 : Du Bureau
+  - [Article 6](art-006.md)
+- CHAPITRE III : DE LA COMPOSITION ET DES POUVOIRS DES MEMBRES DU BUREAU DU CONGRES
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+- CHAPITRE IV : DES MA TIERES RELEVANT DES ATTRIBUTIONS DU CONGRES
+  - [Article 12](art-012.md)
+- Section 1 : De la révision constitutionnelle
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+- Section 2 : De la communication du Président de la République
+  - [Article 18](art-018.md)
+- Section 3 : De la déclaration de guerre
+  - [Article 19](art-019.md)
+- CHAPITRE V : DU FONCTIONNEMENT
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+  - [Article 24](art-024.md)
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+  - [Article 28](art-028.md)
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+- CHAPITRE VI : DU MODE DE VOTATION
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+- CHAPITRE VII : DU REGIME DISCIPLINAIRE
+  - [Article 38](art-038.md)
+- CHAPITRE III : DES MOYENS FINANCIERS DU CONGRES
+  - [Article 39](art-039.md)
+- CHAPITRE IX : DES DISPOSITIONS DIVERSES ET FINALES
+  - [Article 40](art-040.md)
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
