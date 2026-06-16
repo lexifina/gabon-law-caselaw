@@ -1,0 +1,234 @@
+# Décision N° 021/CC du 02/06/2026 relative à la requête présentée par le Président du Conseil Economique, Social, Environnemental et Culturel tendant au contrôle de constitutionnalité du Règlement Intérieur de ladite Institution
+
+- Nature: Décision
+- Numéro: 021/CC
+- Date du texte: 2026-06-02
+- Autorité: COUR CONSTITUTIONNELLE
+- Publication: Journal officiel n°119 du 2026-06-16
+- Source: https://www.journal-officiel.ga/22534-021-cc-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+  - [Article 1er](art-001.md)
+  - [Article 2](art-002.md)
+  - [Article 3](art-003.md)
+  - [Article 4](art-004.md)
+- Chapitre 4 nouveau : « DES AUTRES SANCTIONS »
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 1er](art-001-2.md)
+  - [Article 2](art-002-2.md)
+- TITRE PREMIER : DES MISSIONS DU CONSEIL ECONOMIQUE, SOCIAL, ENVIRONNEMENTAL ET CULTUREL
+  - [Article 3](art-003-2.md)
+  - [Article 4](art-004-2.md)
+  - [Article 5](art-005-2.md)
+- TITRE II : DE L'ORGANISATION DU CONSEIL ÉCONOMIQUE, SOCIAL, ENVIRONNEMENTAL ET CULTUREL
+- CHAPITRE Ier : DES CONSEILLERS MEMBRES
+  - [Article 6](art-006-2.md)
+  - [Article 7](art-007-2.md)
+- CHAPITRE II : DES ORGANES ET STRUCTURES DE TRAVAIL DU CONSEIL
+  - [Article 8](art-008.md)
+- Section 1 : De l'Assemblée Plénière
+- Sous-section 1 : De la nature et de la composition de l'Assemblée Plénière
+  - [Article 9](art-009.md)
+- Sous-section 2 : Des décisions de l'Assemblée Plénière et de leur transmission
+  - [Article 10](art-010.md)
+  - [Article 11](art-011.md)
+  - [Article 12](art-012.md)
+- Sous-section 3 : Des groupes
+  - [Article 13](art-013.md)
+  - [Article 14](art-014.md)
+  - [Article 15](art-015.md)
+- Section 2 : Du Bureau du Conseil.
+  - [Article 16](art-016.md)
+  - [Article 17](art-017.md)
+  - [Article 18](art-018.md)
+  - [Article 19](art-019.md)
+- Section 3 : De la Commission Permanente
+  - [Article 20](art-020.md)
+  - [Article 21](art-021.md)
+  - [Article 22](art-022.md)
+- Section 4 : Des Commissions Spécialisées
+  - [Article 23](art-023.md)
+- Sous-section 1 : De la Commission Aménagement du Territoire, Environnement et Développement Durable
+  - [Article 24](art-024.md)
+- Sous-section 2 : De la Commission Activités Productives, Matières Premières et Transformation Locale
+  - [Article 25](art-025.md)
+- Sous-section 3 : De la Commission Employabilité, Social et Culture
+  - [Article 26](art-026.md)
+- Sous-section 4 : De la Commission Economie, Finance et Budget
+  - [Article 27](art-027.md)
+- Sous-section 5 : De la Commission Éducation, Santé, Formation, Recherche et Bien-être pour tous
+  - [Article 28](art-028.md)
+- Sous-section 6 : De la Commission Relations Extérieures, Commerce et Défense
+  - [Article 29](art-029.md)
+- Sous-section 7 : De la Commission Agriculture, Elevage, Pêche et Alimentation
+  - [Article 30](art-030.md)
+- Sous-section 8 : De la Commission Communication et Nouvelles Technologies de l'Information
+  - [Article 31](art-031.md)
+- Sous-section 9 : De la composition des Commissions Spécialisées
+  - [Article 32](art-032.md)
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+- Section 5 : Des Commissions Ad hoc
+  - [Article 35](art-035.md)
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+- CHAPITRE III : DES MEMBRES DU BUREAU DU CONSEIL
+- Section 1 : Du Président
+- Sous-section 1 : De la nomination et des attributions du Président
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+  - [Article 40](art-040.md)
+- Sous-section 2 : De l'intérim du Président
+  - [Article 41](art-041.md)
+- Sous-section 3 : Du remplacement du Président
+  - [Article 42](art-042.md)
+- Section 2 : Des Vice-Présidents
+  - [Article 43](art-043.md)
+- Section 3 : Des Questeurs
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+- Section 4 : Des Secrétaires
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+- TITRE III : DU FONCTIONNEMENT
+- CHAPITRE Ier : DU FONCTIONNEMENT DE L’ASSEMBLEE PLÉNIÈRE
+  - [Article 49](art-049.md)
+  - [Article 50](art-050.md)
+- Section 1 : Des Sessions
+- Sous-section 1 : De la session ordinaire
+  - [Article 51](art-051.md)
+  - [Article 52](art-052.md)
+- Sous-section 2 : De la session extraordinaire
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+- Sous-section 3 : Des travaux préparatoires de la session
+  - [Article 55](art-055.md)
+- Section 2 : Des Séances Plénières
+- Sous-section 1 : De la convocation et de l'ouverture des séances
+  - [Article 56](art-056.md)
+  - [Article 57](art-057.md)
+  - [Article 58](art-058.md)
+  - [Article 59](art-059.md)
+  - [Article 60](art-060.md)
+- Sous-section 2 : De l'ordre du jour
+  - [Article 61](art-061.md)
+  - [Article 62](art-062.md)
+- Sous-section 3 : Des excuses
+  - [Article 63](art-063.md)
+- Sous-section 4 : De la prise de parole
+  - [Article 64](art-064.md)
+- Sous-section 5 : De la publicité des Séances Plénières
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+- Sous-section 6 : Des délibérations
+  - [Article 67](art-067.md)
+- Sous-section 7 : Mode de votation
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+- Sous-section 8 : Travaux des Commissions
+  - [Article 70](art-070.md)
+  - [Article 71](art-071.md)
+  - [Article 72](art-072.md)
+  - [Article 73](art-073.md)
+  - [Article 74](art-074.md)
+  - [Article 75](art-075.md)
+  - [Article 76](art-076.md)
+  - [Article 77](art-077.md)
+  - [Article 78](art-078.md)
+- CHAPITRE II : DU FONCTIONNEMENT DU BUREAU DU CONSEIL
+  - [Article 79](art-079.md)
+  - [Article 80](art-080.md)
+- CHAPITRE III : DU FONCTIONNEMENT DES COMMISSIONS SPECIALISEES ET DES COMMISSIONS AD HOC
+  - [Article 81](art-081.md)
+  - [Article 82](art-082.md)
+  - [Article 83](art-083.md)
+  - [Article 84](art-084.md)
+  - [Article 85](art-085.md)
+  - [Article 86](art-086.md)
+- CHAPITRE IV : DU FONCTIONNEMENT DE LA COMMISSION PERMANENTE
+  - [Article 87](art-087.md)
+  - [Article 88](art-088.md)
+  - [Article 89](art-089.md)
+- CHAPITRE V : DU FONCTIONNEMENT DU SECRETARIAT GENERAL
+  - [Article 90](art-090.md)
+- CHAPITRE VI : DE LA REPRESENTATION DU CONSEIL
+  - [Article 91](art-091.md)
+  - [Article 92](art-092.md)
+  - [Article 93](art-093.md)
+- TITRE IV : DES AVIS ET DES PROPOSITIONS
+- CHAPITRE Ier : DU DEPOT ET DE L'EXAMEN DES DEMANDES D'AVIS ET DE PROPOSITIONS
+- Section 1 : Du dépôt
+  - [Article 94](art-094.md)
+  - [Article 95](art-095.md)
+  - [Article 96](art-096.md)
+- Section 2 : De l'examen
+  - [Article 97](art-097.md)
+- CHAPITRE II : DES PROJETS D'AVIS ET PROPOSITIONS ET LEUR ISSUE
+- Section 1 : Des projets
+  - [Article 98](art-098.md)
+  - [Article 99](art-099.md)
+- Section 2 : De l'issue des projets
+  - [Article 100](art-100.md)
+- Sous-section 1 : De l’adoption
+  - [Article 101](art-101.md)
+- Sous-section 2 : Des amendements et du rejet
+  - [Article 102](art-102.md)
+  - [Article 103](art-103.md)
+  - [Article 104](art-104.md)
+  - [Article 105](art-105.md)
+- Section 3 : De la rédaction des avis et propositions
+  - [Article 106](art-106.md)
+- CHAPITRE III : DU SUIVI DES AVIS ET PROPOSITIONS
+  - [Article 107](art-107.md)
+  - [Article 108](art-108.md)
+- TITRE V : DE LA DISCIPLINE
+- CHAPITRE Ier : DES DIFFERENTES SANCTIONS DISCIPLINAIRES
+  - [Article 109](art-109.md)
+  - [Article 110](art-110.md)
+- CHAPITRE II : DU RAPPEL A L'ORDRE
+- Section 1 : Du rappel à l'ordre simple
+  - [Article 111](art-111.md)
+- Section 2 : Du rappel à l'ordre avec inscription au procès-verbal
+  - [Article 112](art-112.md)
+- CHAPITRE III : DE LA CENSURE
+- Section 1 : De la censure avec privation temporaire de la parole
+  - [Article 113](art-113.md)
+- Section 2 : De la censure avec exclusion temporaire privative de l'indemnité journalière
+  - [Article 114](art-114.md)
+  - [Article 115](art-115.md)
+- CHAPITRE IV : DES AUTRES SANCTIONS
+  - [Article 116](art-116.md)
+  - [Article 117](art-117.md)
+  - [Article 118](art-118.md)
+  - [Article 119](art-119.md)
+  - [Article 120](art-120.md)
+- TITRE VI : LES DISPOSITIONS FINANCIERES
+- CHAPITRE Ier : DES INDEMNITES
+- Section 1 : De l'indemnité de séance
+  - [Article 121](art-121.md)
+  - [Article 122](art-122.md)
+- Section 2 : De l'indemnité de session
+  - [Article 123](art-123.md)
+- CHAPITRE II : DE L'AUTONOMIE DE GESTION FINANCIERE
+  - [Article 124](art-124.md)
+- TITRE VII : DE LA REVISION DU REGLEMENT INTERIEUR
+  - [Article 125](art-125.md)
+  - [Article 126](art-126.md)
+  - [Article 127](art-127.md)
+- TITRE VIII : DES DISPOSITIONS DIVERSES ET FINALES
+- CHAPITRE Ier : DES AVANTAGES DES MEMBRES DU CONSEIL
+- Section 1 : Des attributs des membres
+  - [Article 128](art-128.md)
+- Section 2 : De l'immunité
+  - [Article 129](art-129.md)
+- CHAPITRE II : DU RÈGLEMENT ADMINISTRATIF ET CÉRÉMONIAL
+  - [Article 130](art-130.md)
+  - [Article 131](art-131.md)
+  - [Article 132](art-132.md)
+  - [Article 133](art-133.md)
+  - [Article 134](art-134.md)
+  - [Article 135](art-135.md)
