@@ -1,0 +1,196 @@
+# Décision N° 019/CC du 28/05/2026 relative à la requête présentée par le Président de l’Autorité de Régulation du Secteur de l’Eau Potable et de l’Energie Electrique en République Gabonaise tendant au contrôle de constitutionnalité du Règlement Intérieur de ladite Autorité de Régulation
+
+- Nature: Décision
+- Numéro: 019/CC
+- Date du texte: 2026-05-28
+- Autorité: COUR CONSTITUTIONNELLE
+- Publication: Journal officiel n°120 BIS du 2026-06-24
+- Source: https://www.journal-officiel.ga/22542-019-cc-/
+
+Texte publié par le Journal officiel de la République gabonaise (journal-officiel.ga), version HTML de l'éditeur, sans OCR.
+
+- Chapitre II : De l’organisation de l’Autorité ;
+- Section I : Du Conseil de Régulation ;
+- Section II : Du Secrétariat Exécutif ;
+- Section III : De l’Agence Comptable ;
+  - [Article 3](art-003.md)
+- SECTION I ancien : DE L’ORGANISATION DES SERVICES DU PRESIDENT DU CONSEIL
+  - [Article 3](art-003-2.md)
+  - [Article 4](art-004.md)
+  - [Article 5](art-005.md)
+  - [Article 6](art-006.md)
+  - [Article 7](art-007.md)
+  - [Article 8](art-008.md)
+  - [Article 9](art-009.md)
+  - [Article 10](art-010.md)
+  - [Article 4 nouveau](art-004-2.md)
+  - [Article 5 nouveau](art-005-2.md)
+  - [Article 6 nouveau](art-006-2.md)
+  - [Article 7 nouveau](art-007-2.md)
+  - [Article 8 nouveau](art-008-2.md)
+  - [Article 9 nouveau](art-009-2.md)
+  - [Article 10 nouveau](art-010-2.md)
+  - [Article 11 nouveau](art-011.md)
+  - [Article 12 nouveau](art-012.md)
+  - [Article 13 nouveau](art-013.md)
+  - [Article 14 nouveau](art-014.md)
+- SECTION II ancien : DE L’ORGANISATION DU SECRETARIAT EXECUTIF
+  - [Article 11](art-011-2.md)
+  - [Article 12](art-012-2.md)
+- Paragraphe 1 : Du Cabinet du Secrétaire Exécutif
+  - [Article 13](art-013-2.md)
+- Paragraphe 2 : Du Cabinet du Secrétaire Exécutif Adjoint
+  - [Article 14](art-014-2.md)
+  - [Article 15](art-015.md)
+  - [Article 15 nouveau](art-015-2.md)
+  - [Article 16 nouveau](art-016.md)
+  - [Article 17 nouveau](art-017.md)
+  - [Article 18 nouveau](art-018.md)
+  - [Article 19 nouveau](art-019.md)
+- SECTION III ancien : DES DIRECTIONS
+  - [Article 16](art-016-2.md)
+  - [Article 20 nouveau](art-020.md)
+  - [Article 1er](art-001.md)
+- Section I : Du Conseil de Régulation ;
+- Section II : Du Secrétariat Exécutif ;
+- Section III : De l’Agence Comptable ;
+  - [Article 2](art-002.md)
+  - [Article 3 nouveau](art-003-3.md)
+- SECTION I nouveau : DU CONSEIL DE REGULATION
+  - [Article 4 nouveau](art-004-3.md)
+  - [Article 5 nouveau](art-005-3.md)
+  - [Article 6 nouveau](art-006-3.md)
+  - [Article 7 nouveau](art-007-3.md)
+  - [Article 8 nouveau](art-008-3.md)
+  - [Article 9 nouveau](art-009-3.md)
+  - [Article 10 nouveau](art-010-3.md)
+  - [Article 11 nouveau](art-011-3.md)
+  - [Article 12 nouveau](art-012-3.md)
+  - [Article 13 nouveau](art-013-3.md)
+  - [Article 14 nouveau](art-014-3.md)
+- SECTION II nouveau : DU SECRETARIAT EXECUTIF
+  - [Article 15 nouveau](art-015-3.md)
+  - [Article 16 nouveau](art-016-3.md)
+  - [Article 17 nouveau](art-017-2.md)
+  - [Article 18 nouveau](art-018-2.md)
+  - [Article 19 nouveau](art-019-2.md)
+- SECTION III nouveau : DE L’AGENCE COMPTABLE
+  - [Article 20 nouveau](art-020-2.md)
+  - [Article 3](art-003-4.md)
+  - [Article 4](art-004-4.md)
+- CHAPITRE Ier : DES DISPOSITIONS GENERALES
+- Section I : De l'objet
+  - [Article 1er](art-001-2.md)
+- Section II : Du champ d'application
+  - [Article 2](art-002-2.md)
+- CHAPITRE II : DE L’ORGANISATION DE L’AUTORITE
+  - [Article 3](art-003-5.md)
+- Section I : Du Conseil de Régulation
+  - [Article 4](art-004-5.md)
+  - [Article 5](art-005-4.md)
+  - [Article 6](art-006-4.md)
+  - [Article 7](art-007-4.md)
+  - [Article 8](art-008-4.md)
+  - [Article 9](art-009-4.md)
+  - [Article 10](art-010-4.md)
+  - [Article 11](art-011-4.md)
+  - [Article 12](art-012-4.md)
+  - [Article 13](art-013-4.md)
+  - [Article 14](art-014-4.md)
+- Section II : Du Secrétariat Exécutif
+  - [Article 15](art-015-4.md)
+  - [Article 16](art-016-4.md)
+  - [Article 17](art-017-3.md)
+  - [Article 18](art-018-3.md)
+  - [Article 19](art-019-3.md)
+- Section III : De l’Agence Comptable
+  - [Article 20](art-020-3.md)
+- CHAPITRE III : DU CONTRAT DE TRAVAIL
+- Section I : Des conditions d'embauche
+  - [Article 21](art-021.md)
+- Section II : Des documents à fournir
+  - [Article 22](art-022.md)
+  - [Article 23](art-023.md)
+- Section III : De l'engagement à l'essai
+  - [Article 24](art-024.md)
+- Section IV : De la prise d’effet du contrat de travail
+  - [Article 25](art-025.md)
+  - [Article 26](art-026.md)
+  - [Article 27](art-027.md)
+- Section V : Des modalités de versement des salaires
+  - [Article 28](art-028.md)
+- CHAPITRE IV : DE L'ORGANISATION DU TRAVAIL
+- Section I : De la durée et des horaires du travail
+  - [Article 29](art-029.md)
+  - [Article 30](art-030.md)
+  - [Article 31](art-031.md)
+  - [Article 32](art-032.md)
+- Section II : Des conges
+- Paragraphe 1 : Des congés annuels
+  - [Article 33](art-033.md)
+  - [Article 34](art-034.md)
+  - [Article 35](art-035.md)
+- Paragraphe 2 : Des congés parentaux
+  - [Article 36](art-036.md)
+  - [Article 37](art-037.md)
+- Section III : Du contrôle de présence et du pointage
+  - [Article 38](art-038.md)
+  - [Article 39](art-039.md)
+- Section IV : Des déplacements et des mutations
+  - [Article 40](art-040.md)
+- CHAPITRE V : DE LA DISCIPLINE DU PERSONNEL
+- Section I : Des retards
+  - [Article 41](art-041.md)
+  - [Article 42](art-042.md)
+  - [Article 43](art-043.md)
+- Section II : Des absences
+  - [Article 44](art-044.md)
+  - [Article 45](art-045.md)
+  - [Article 46](art-046.md)
+- Section III : Des permissions exceptionnelles
+  - [Article 47](art-047.md)
+  - [Article 48](art-048.md)
+  - [Article 49](art-049.md)
+- CHAPITRE VI : DES OBLIGATIONS DU PERSONNEL
+- Section I : Des obligations générales
+  - [Article 50](art-050.md)
+- Section II : Des obligations spécifiques
+- Paragraphe 1 : De la mise à disposition et de l'entretien du matériel
+  - [Article 51](art-051.md)
+- Paragraphe 2 : De la clause de non-concurrence et du secret professionnel
+  - [Article 52](art-052.md)
+  - [Article 53](art-053.md)
+  - [Article 54](art-054.md)
+- Section III : Des interdictions
+  - [Article 55](art-055.md)
+- Section I : De la gradation des sanctions
+  - [Article 56](art-056.md)
+- Section II : De l'avertissement
+- Paragraphe 1 : Avertissement verbal devant témoin ou le délégué du personnel
+  - [Article 57](art-057.md)
+- Paragraphe 2 : Avertissement écrit
+  - [Article 58](art-058.md)
+- Section III : Du blâme avec inscription au dossier
+  - [Article 59](art-059.md)
+- Section IV : De la mise à pied
+- Paragraphe 1 : De la mise à pied de trois (3) jours
+  - [Article 60](art-060.md)
+- Paragraphe 2 : De la mise à pied de huit (8) jours
+  - [Article 61](art-061.md)
+- Section V : Du licenciement pour faute
+- Paragraphe 1 : Du licenciement pour faute grave
+  - [Article 62](art-062.md)
+- Paragraphe 2 : Du licenciement pour faute lourde
+  - [Article 63](art-063.md)
+  - [Article 64](art-064.md)
+- Section VI : De la procédure disciplinaire
+- Paragraphe 1 : De la procédure disciplinaire en matière de sanction mineure
+  - [Article 65](art-065.md)
+  - [Article 66](art-066.md)
+  - [Article 67](art-067.md)
+- Paragraphe 2 : De la procédure disciplinaire en matière de sanctions majeures
+  - [Article 68](art-068.md)
+  - [Article 69](art-069.md)
+  - [Article 70](art-070.md)
+- CHAPITRE X : DE LA PUBLICATION ET DE L'ENTREE EN VIGUEUR
+  - [Article 71](art-071.md)
