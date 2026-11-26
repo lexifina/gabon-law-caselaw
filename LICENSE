@@ -2,5 +2,9 @@ The decisions come from the Journal Officiel de la République Gabonaise (www.jo
 26 November 2026. The site publishes no licence for its pages; court decisions are public acts of the Republic of
 Gabon, reproduced with attribution; their copyright status is not confirmed here.
 
+The decisions under ohada/ come from the dataset "OHADA CCJA Court Decisions Corpus" by Maathis-com,
+https://huggingface.co/datasets/Maathis-com/ohada-ccja-corpus, licensed CC-BY-4.0
+(https://creativecommons.org/licenses/by/4.0/); only its full_text field is used, unchanged.
+
 Lexifina's own contributions (the arrangement, commit messages and tools) are dedicated to the public domain under
 CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/legalcode
